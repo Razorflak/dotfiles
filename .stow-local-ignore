@@ -2,3 +2,6 @@ Google Drive
 ^\.git$
 ^\.gitignore$
 ^\.gitmodules$
+^\.agents$
+^\.codex$
+.*\.sample$

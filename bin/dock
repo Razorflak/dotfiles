@@ -1,0 +1,19 @@
+#!/bin/bash
+
+echo "🔌 Redémarrage audio + clamshell dock..."
+
+# Restart audio (PipeWire + Wireplumber)
+systemctl --user restart pipewire.service pipewire-pulse.service wireplumber.service
+
+# Reload monitors (hotplug)
+hyprctl reload
+
+# Désactive eDP-1 (clamshell)
+hyprctl keyword monitor "eDP-1,disable"
+
+pkill waybar
+waybar&
+
+
+echo "✅ Dock reconnect OK ! (audio rescan + clamshell)"
+

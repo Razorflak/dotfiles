@@ -2,9 +2,9 @@
 !.config/nvim
 !.config/lazygit
 !.config/lazydocker
-pec/specific/*.zsh
-pec/specific/*.sh
-!pec/specific/*.zsh.sample
 
-pe-bin/specific/*
-!pe-bin/specific/*.zsh.sample
+# Les configurations spécifiques sont versionnées, sauf leurs secrets.
+shell/spec_*/secrets.zsh
+
+# Le profil actif est propre à chaque machine.
+dotfiles_profile

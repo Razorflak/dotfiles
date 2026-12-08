@@ -9,7 +9,7 @@ systemctl --user restart pipewire.service pipewire-pulse.service wireplumber.ser
 hyprctl reload
 
 # Désactive eDP-1 (clamshell)
-hyprctl keyword monitor "eDP-1,disable"
+hyprctl eval 'hl.monitor({ output = "eDP-1", disabled = true })'
 
 pkill waybar
 waybar&

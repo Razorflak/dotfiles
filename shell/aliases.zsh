@@ -16,3 +16,5 @@ alias or='vim "$HOME/GDrive/Obsidian-vault/work/inbox/"*.md'
 
 
 alias fvim="fzf --bind 'enter:become(nvim {})'"
+
+alias tm='tmux new-session -A -s dev'
